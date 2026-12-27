@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eeeeee;
+    color: #222;
+    max-width: 900px;
+    margin: auto;
+    padding: 12px;
+    line-height: 1.5;
+}
+
+header {
+    margin: 10px 0;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    background: #333;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    margin-right: 18px;
+}
+
+section {
+    background: white;
+    border: 1px solid #ccc;
+    margin: 14px 0;
+    padding: 14px;
+    scroll-margin-top: 60px;
+}
+
+img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+}
+
+input,
+button {
+    padding: 8px;
+    margin: 5px 4px 5px 0;
+}
+
+button {
+    cursor: pointer;
+}
+
+footer {
+    padding: 4px 14px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 8px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 3px 10px 3px 0;
+    }
+}

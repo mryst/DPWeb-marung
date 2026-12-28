@@ -1,0 +1,45 @@
+// True only for positive whole number, "67" "2027"
+function isPositiveInteger(text) {
+    return /^[0-9]+$/.test(text);
+}
+
+function calculate(left, operator, right) {
+    if ((operator === "/" || operator === "%") && right === 0) {
+        return "It's over 9000!";
+    }
+    if (operator === "+") {
+        return left + right;
+    }
+    if (operator === "-") {
+        return left - right;
+    }
+    if (operator === "*") {
+        return left * right;
+    }
+    if (operator === "/") {
+        return left / right;
+    }
+    return left % right;
+}
+
+$("#calculator").on("submit", function (event) {
+    // prevent form from reloading
+    event.preventDefault();
+
+    const left = $("#left").val().trim();
+    const operator = $("#operator").val();
+    const right = $("#right").val().trim();
+
+    if (!isPositiveInteger(left) || !isPositiveInteger(right)) {
+        alert("Error :(");
+        return;
+    }
+
+    const result = calculate(Number(left), operator, Number(right));
+    console.log(result);
+    alert(result);
+});
+
+setInterval(function () {
+    alert("Please, use me...");
+}, 30000);

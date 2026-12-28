@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.image {
+    height: 100vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    text-shadow: 0 0 8px black;
+}
+
+.first {
+    background-image: url("https://images.squarespace-cdn.com/content/v1/5f0097caead12b7ccccaac20/1606524859807-WNWCJSVETLLSKFMFZC0X/dawid-zawila--G3rw6Y02D0-unsplash.jpg");
+}
+
+.second {
+    background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Savault_Chapel_Under_Milky_Way_BLS.jpg/1920px-Savault_Chapel_Under_Milky_Way_BLS.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail");
+}
+
+.block {
+    height: 60vh;
+    background-color: black;
+}
